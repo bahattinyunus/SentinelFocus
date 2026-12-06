@@ -131,3 +131,7 @@ SentinelFocus, kişisel üretkenlik mühendisliğinde son sözdür.
 [DİRENİŞE KATILIN](CONTRIBUTING.md) | [LİSANS_ANLAŞMASI](LICENSE.md)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
